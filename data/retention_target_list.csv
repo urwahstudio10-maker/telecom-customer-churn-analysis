@@ -1,0 +1,251 @@
+customer_id,region,contract_type,plan,tenure_months,monthly_charges_pkr,churn_risk
+CUST101339,Lahore,Prepaid,Standard,8,1456.0,0.895
+CUST102474,Multan,Prepaid,Basic,3,823.0,0.853
+CUST100960,Karachi,Prepaid,Basic,13,897.0,0.848
+CUST100493,Peshawar,Prepaid,Basic,4,823.0,0.823
+CUST104626,Peshawar,Postpaid Monthly,Basic,1,938.0,0.812
+CUST104753,Karachi,Prepaid,Basic,6,738.0,0.808
+CUST103351,Islamabad,Prepaid,Premium,16,2346.0,0.792
+CUST103571,Lahore,Prepaid,Premium,1,2973.0,0.777
+CUST102518,Lahore,Prepaid,Basic,4,790.0,0.776
+CUST100305,Karachi,Prepaid,Standard,4,1646.0,0.772
+CUST104724,Multan,Prepaid,Standard,1,1563.0,0.771
+CUST101542,Karachi,Prepaid,Premium,33,3263.0,0.759
+CUST102993,Lahore,Prepaid,Premium,2,3350.0,0.747
+CUST102109,Peshawar,Prepaid,Basic,23,1058.0,0.739
+CUST103704,Karachi,Prepaid,Standard,15,1456.0,0.738
+CUST100925,Multan,Prepaid,Basic,2,764.0,0.736
+CUST102334,Karachi,Prepaid,Basic,3,846.0,0.734
+CUST100437,Karachi,Prepaid,Basic,5,807.0,0.732
+CUST102746,Peshawar,Prepaid,Standard,20,1689.0,0.729
+CUST102544,Multan,Prepaid,Standard,11,1335.0,0.727
+CUST102230,Karachi,Prepaid,Basic,10,714.0,0.727
+CUST101274,Quetta,Prepaid,Basic,6,924.0,0.726
+CUST103993,Peshawar,Prepaid,Basic,5,923.0,0.724
+CUST100183,Quetta,Prepaid,Standard,8,1451.0,0.716
+CUST104721,Karachi,Prepaid,Premium,4,2849.0,0.715
+CUST104509,Islamabad,Prepaid,Basic,4,870.0,0.705
+CUST102429,Karachi,Postpaid Monthly,Premium,12,3280.0,0.695
+CUST100736,Lahore,Prepaid,Standard,2,1709.0,0.689
+CUST101454,Lahore,Prepaid,Standard,6,1683.0,0.686
+CUST100549,Lahore,Prepaid,Standard,14,1508.0,0.685
+CUST101898,Lahore,Prepaid,Standard,19,1440.0,0.684
+CUST100810,Islamabad,Prepaid,Standard,10,1352.0,0.683
+CUST102295,Lahore,Prepaid,Premium,4,3134.0,0.68
+CUST100139,Lahore,Prepaid,Premium,8,2335.0,0.679
+CUST103876,Quetta,Prepaid,Premium,36,3029.0,0.678
+CUST100412,Multan,Prepaid,Basic,3,985.0,0.676
+CUST100347,Multan,Prepaid,Standard,14,1519.0,0.672
+CUST100685,Peshawar,Prepaid,Basic,2,791.0,0.67
+CUST104276,Lahore,Prepaid,Premium,1,2761.0,0.668
+CUST103966,Lahore,Prepaid,Standard,4,1592.0,0.666
+CUST102636,Karachi,Prepaid,Standard,14,1387.0,0.664
+CUST103342,Multan,Prepaid,Standard,12,1411.0,0.664
+CUST100263,Karachi,Prepaid,Premium,8,3060.0,0.664
+CUST101025,Karachi,Prepaid,Premium,12,2534.0,0.663
+CUST102631,Lahore,Prepaid,Standard,17,1504.0,0.661
+CUST104515,Multan,Prepaid,Premium,1,3300.0,0.655
+CUST100847,Lahore,Postpaid Monthly,Basic,20,821.0,0.653
+CUST100582,Karachi,Prepaid,Basic,5,845.0,0.653
+CUST102086,Lahore,Prepaid,Standard,6,1405.0,0.653
+CUST104644,Islamabad,Prepaid,Premium,2,2949.0,0.65
+CUST102516,Karachi,Prepaid,Premium,1,2941.0,0.648
+CUST100747,Islamabad,Prepaid,Premium,18,2740.0,0.648
+CUST101839,Lahore,Postpaid Monthly,Premium,1,2923.0,0.648
+CUST103502,Islamabad,Prepaid,Basic,3,976.0,0.646
+CUST102919,Lahore,Postpaid Monthly,Basic,1,757.0,0.643
+CUST101899,Karachi,Prepaid,Premium,16,2625.0,0.641
+CUST104614,Islamabad,Prepaid,Basic,1,788.0,0.637
+CUST101447,Karachi,Prepaid,Standard,13,1163.0,0.637
+CUST103778,Islamabad,Postpaid Monthly,Premium,9,2239.0,0.637
+CUST103440,Multan,Prepaid,Standard,4,1343.0,0.635
+CUST100294,Karachi,Postpaid Monthly,Standard,7,1489.0,0.629
+CUST103097,Karachi,Prepaid,Standard,20,1289.0,0.629
+CUST102981,Karachi,Prepaid,Premium,8,2786.0,0.627
+CUST103600,Islamabad,Prepaid,Standard,36,1443.0,0.624
+CUST104547,Islamabad,Prepaid,Standard,10,1721.0,0.624
+CUST102705,Multan,Prepaid,Standard,3,1390.0,0.622
+CUST103423,Quetta,Prepaid,Premium,4,3432.0,0.621
+CUST103328,Peshawar,Prepaid,Standard,13,1266.0,0.617
+CUST101238,Lahore,Prepaid,Premium,1,2886.0,0.616
+CUST101942,Peshawar,Prepaid,Standard,19,1348.0,0.616
+CUST104168,Lahore,Prepaid,Basic,62,721.0,0.615
+CUST102529,Multan,Postpaid Monthly,Basic,5,593.0,0.615
+CUST101502,Islamabad,Prepaid,Standard,18,1554.0,0.614
+CUST102136,Karachi,Prepaid,Basic,21,694.0,0.614
+CUST102284,Karachi,Prepaid,Premium,26,3335.0,0.613
+CUST100438,Lahore,Postpaid Monthly,Premium,4,2564.0,0.611
+CUST102448,Quetta,Postpaid Monthly,Standard,11,1117.0,0.611
+CUST101779,Peshawar,Prepaid,Standard,5,1419.0,0.611
+CUST100058,Lahore,Prepaid,Standard,16,1683.0,0.61
+CUST100580,Lahore,Prepaid,Standard,14,1419.0,0.608
+CUST104912,Lahore,Prepaid,Premium,12,2883.0,0.608
+CUST104567,Karachi,Prepaid,Standard,20,1738.0,0.608
+CUST103599,Karachi,Prepaid,Basic,21,708.0,0.608
+CUST101659,Islamabad,Prepaid,Basic,32,763.0,0.608
+CUST101361,Karachi,Prepaid,Standard,36,1407.0,0.606
+CUST104925,Karachi,Prepaid,Premium,10,2806.0,0.606
+CUST102749,Peshawar,Prepaid,Standard,5,1396.0,0.605
+CUST103442,Karachi,Prepaid,Basic,3,887.0,0.603
+CUST101485,Karachi,Prepaid,Premium,2,2225.0,0.601
+CUST102915,Peshawar,Prepaid,Premium,4,2574.0,0.6
+CUST101350,Islamabad,Postpaid Monthly,Standard,14,1397.0,0.598
+CUST103288,Multan,Prepaid,Basic,10,769.0,0.596
+CUST103754,Islamabad,Prepaid,Basic,14,694.0,0.596
+CUST103644,Peshawar,Prepaid,Basic,18,875.0,0.594
+CUST100552,Multan,Prepaid,Basic,12,766.0,0.593
+CUST101936,Lahore,Prepaid,Premium,60,2854.0,0.59
+CUST103666,Lahore,Prepaid,Standard,7,1387.0,0.589
+CUST104022,Peshawar,Prepaid,Premium,19,2736.0,0.587
+CUST100241,Quetta,Postpaid Monthly,Basic,6,722.0,0.587
+CUST101405,Quetta,Prepaid,Standard,11,1647.0,0.586
+CUST102671,Karachi,Prepaid,Basic,3,764.0,0.583
+CUST103298,Lahore,Prepaid,Basic,30,712.0,0.582
+CUST103587,Lahore,Prepaid,Basic,13,706.0,0.581
+CUST102987,Quetta,Prepaid,Premium,13,2934.0,0.581
+CUST102048,Peshawar,Prepaid,Standard,40,1792.0,0.58
+CUST101838,Karachi,Postpaid Monthly,Premium,8,2132.0,0.579
+CUST100421,Islamabad,Prepaid,Standard,1,1836.0,0.578
+CUST101436,Islamabad,Prepaid,Standard,1,1468.0,0.577
+CUST104467,Karachi,Postpaid Monthly,Standard,6,1500.0,0.576
+CUST100969,Islamabad,Prepaid,Standard,19,1320.0,0.575
+CUST101702,Karachi,Prepaid,Premium,18,2818.0,0.575
+CUST103889,Lahore,Prepaid,Basic,14,868.0,0.574
+CUST104935,Multan,Prepaid,Basic,9,1020.0,0.574
+CUST102000,Lahore,Postpaid Monthly,Standard,14,1533.0,0.574
+CUST103276,Islamabad,Prepaid,Basic,15,930.0,0.572
+CUST102252,Quetta,Prepaid,Premium,11,2256.0,0.571
+CUST104090,Lahore,Prepaid,Standard,7,1493.0,0.571
+CUST104402,Karachi,Prepaid,Standard,19,1566.0,0.57
+CUST103282,Karachi,Prepaid,Basic,37,831.0,0.569
+CUST104212,Islamabad,Prepaid,Basic,6,827.0,0.568
+CUST102242,Multan,Prepaid,Standard,7,1524.0,0.567
+CUST100474,Karachi,Prepaid,Standard,6,1733.0,0.565
+CUST102461,Peshawar,Postpaid Monthly,Standard,5,1322.0,0.565
+CUST103272,Lahore,Postpaid Monthly,Premium,12,3458.0,0.565
+CUST101973,Peshawar,Prepaid,Premium,9,2915.0,0.565
+CUST101476,Karachi,Prepaid,Standard,3,1545.0,0.564
+CUST102302,Lahore,Prepaid,Premium,25,2605.0,0.561
+CUST100122,Karachi,Prepaid,Basic,7,818.0,0.559
+CUST103290,Karachi,Prepaid,Standard,15,1690.0,0.558
+CUST102130,Karachi,Prepaid,Standard,4,1656.0,0.558
+CUST103156,Quetta,Prepaid,Premium,3,2576.0,0.557
+CUST100908,Lahore,Prepaid,Basic,8,718.0,0.556
+CUST103998,Islamabad,Prepaid,Premium,28,3085.0,0.556
+CUST100257,Islamabad,Prepaid,Basic,9,671.0,0.555
+CUST100829,Multan,Prepaid,Standard,23,1907.0,0.554
+CUST100487,Lahore,Prepaid,Basic,25,768.0,0.553
+CUST104543,Karachi,Prepaid,Standard,13,1583.0,0.552
+CUST104446,Lahore,Prepaid,Standard,5,1494.0,0.551
+CUST103409,Karachi,Prepaid,Standard,9,1585.0,0.55
+CUST103321,Karachi,Prepaid,Standard,56,1570.0,0.55
+CUST103676,Peshawar,Prepaid,Standard,7,1311.0,0.549
+CUST102037,Islamabad,Prepaid,Standard,10,1577.0,0.549
+CUST100457,Multan,Prepaid,Standard,5,1318.0,0.548
+CUST100271,Lahore,Prepaid,Premium,16,2436.0,0.548
+CUST100240,Peshawar,Postpaid Monthly,Basic,2,716.0,0.547
+CUST102125,Lahore,Prepaid,Premium,17,2593.0,0.547
+CUST101303,Peshawar,Prepaid,Basic,32,806.0,0.546
+CUST104034,Peshawar,Prepaid,Standard,4,1950.0,0.546
+CUST103029,Quetta,Prepaid,Standard,20,1708.0,0.546
+CUST104263,Karachi,Postpaid Monthly,Premium,13,2957.0,0.546
+CUST104219,Multan,Postpaid Monthly,Basic,2,905.0,0.544
+CUST101976,Lahore,Prepaid,Standard,22,1646.0,0.544
+CUST104440,Lahore,Prepaid,Standard,29,1550.0,0.544
+CUST100860,Islamabad,Postpaid Monthly,Standard,22,1415.0,0.543
+CUST102127,Lahore,Prepaid,Standard,21,1701.0,0.543
+CUST102551,Lahore,Prepaid,Standard,26,1234.0,0.543
+CUST104298,Multan,Prepaid,Standard,15,1604.0,0.539
+CUST104634,Islamabad,Postpaid Monthly,Standard,55,1741.0,0.538
+CUST104499,Lahore,Postpaid Monthly,Basic,31,869.0,0.535
+CUST102374,Quetta,Prepaid,Standard,26,1567.0,0.534
+CUST102485,Quetta,Prepaid,Standard,37,1357.0,0.534
+CUST101156,Islamabad,Prepaid,Standard,4,1639.0,0.534
+CUST101543,Lahore,Prepaid,Standard,22,1725.0,0.534
+CUST102228,Quetta,Prepaid,Basic,21,813.0,0.534
+CUST101391,Karachi,Postpaid Monthly,Standard,9,1698.0,0.533
+CUST101503,Karachi,Prepaid,Premium,20,3448.0,0.533
+CUST102863,Lahore,Prepaid,Standard,3,1526.0,0.532
+CUST101182,Quetta,Prepaid,Standard,14,1434.0,0.532
+CUST104460,Peshawar,Prepaid,Premium,11,2405.0,0.532
+CUST102172,Karachi,Prepaid,Standard,13,1367.0,0.53
+CUST104208,Lahore,Prepaid,Basic,14,735.0,0.53
+CUST102759,Peshawar,Prepaid,Standard,21,1427.0,0.53
+CUST104815,Lahore,Prepaid,Basic,15,727.0,0.53
+CUST100220,Lahore,Prepaid,Basic,25,717.0,0.53
+CUST100428,Karachi,Prepaid,Premium,13,2143.0,0.529
+CUST103101,Lahore,Prepaid,Basic,10,836.0,0.528
+CUST100463,Lahore,Prepaid,Standard,55,1584.0,0.528
+CUST101069,Karachi,Prepaid,Basic,12,876.0,0.528
+CUST102585,Lahore,Prepaid,Basic,12,740.0,0.527
+CUST104958,Multan,Prepaid,Basic,26,858.0,0.527
+CUST104147,Islamabad,Postpaid Monthly,Standard,4,1561.0,0.526
+CUST103741,Karachi,Prepaid,Standard,3,1806.0,0.526
+CUST104266,Quetta,Prepaid,Standard,7,1692.0,0.526
+CUST101545,Karachi,Prepaid,Premium,31,1494.0,0.525
+CUST104376,Karachi,Postpaid Monthly,Premium,11,2561.0,0.524
+CUST101747,Quetta,Prepaid,Standard,19,1345.0,0.523
+CUST100657,Islamabad,Prepaid,Standard,27,1573.0,0.523
+CUST101190,Quetta,Prepaid,Premium,5,2205.0,0.523
+CUST104453,Quetta,Postpaid Monthly,Standard,1,1796.0,0.522
+CUST100300,Islamabad,Postpaid Monthly,Standard,2,1809.0,0.521
+CUST101177,Karachi,Prepaid,Basic,11,944.0,0.521
+CUST102734,Karachi,Prepaid,Standard,14,1306.0,0.52
+CUST100907,Lahore,Prepaid,Standard,15,1123.0,0.52
+CUST101160,Karachi,Prepaid,Standard,17,1348.0,0.519
+CUST102495,Lahore,Prepaid,Standard,36,1217.0,0.519
+CUST101532,Multan,Postpaid Monthly,Standard,41,1534.0,0.519
+CUST100614,Quetta,Prepaid,Standard,31,1549.0,0.518
+CUST104640,Multan,Prepaid,Standard,37,1230.0,0.516
+CUST102849,Lahore,Prepaid,Standard,6,1518.0,0.514
+CUST102559,Karachi,Prepaid,Premium,23,2964.0,0.514
+CUST103920,Lahore,Prepaid,Basic,4,786.0,0.514
+CUST100861,Lahore,Postpaid Monthly,Basic,1,827.0,0.514
+CUST104307,Karachi,Prepaid,Premium,38,2622.0,0.513
+CUST104751,Islamabad,Prepaid,Premium,14,3005.0,0.513
+CUST103822,Multan,Prepaid,Standard,13,1566.0,0.511
+CUST102011,Karachi,Prepaid,Premium,9,3095.0,0.509
+CUST100111,Karachi,Prepaid,Standard,13,1757.0,0.508
+CUST103317,Lahore,Prepaid,Premium,11,2850.0,0.507
+CUST101174,Karachi,Prepaid,Basic,10,912.0,0.507
+CUST104953,Peshawar,Postpaid 12-Month,Standard,48,1056.0,0.506
+CUST100246,Quetta,Postpaid Monthly,Standard,4,1296.0,0.506
+CUST101607,Karachi,Prepaid,Basic,5,829.0,0.506
+CUST100425,Peshawar,Postpaid Monthly,Standard,1,1422.0,0.506
+CUST101538,Islamabad,Postpaid Monthly,Standard,12,1497.0,0.505
+CUST102074,Lahore,Prepaid,Standard,32,1407.0,0.505
+CUST104250,Karachi,Prepaid,Basic,14,949.0,0.504
+CUST104599,Multan,Prepaid,Standard,11,1686.0,0.504
+CUST100231,Lahore,Prepaid,Premium,32,2963.0,0.504
+CUST103946,Quetta,Prepaid,Basic,4,669.0,0.503
+CUST100481,Karachi,Prepaid,Basic,22,790.0,0.503
+CUST102097,Karachi,Prepaid,Basic,27,886.0,0.503
+CUST102723,Karachi,Prepaid,Basic,34,784.0,0.502
+CUST101256,Lahore,Postpaid Monthly,Standard,24,1396.0,0.502
+CUST104183,Karachi,Prepaid,Premium,18,2690.0,0.502
+CUST102561,Lahore,Postpaid Monthly,Basic,7,750.0,0.501
+CUST100741,Lahore,Prepaid,Standard,17,1425.0,0.501
+CUST102861,Lahore,Prepaid,Basic,10,670.0,0.5
+CUST101133,Karachi,Postpaid Monthly,Basic,13,657.0,0.499
+CUST100770,Lahore,Prepaid,Standard,5,1536.0,0.499
+CUST100306,Quetta,Prepaid,Premium,12,2726.0,0.498
+CUST104670,Karachi,Prepaid,Basic,19,843.0,0.498
+CUST103500,Peshawar,Prepaid,Basic,1,735.0,0.498
+CUST101996,Lahore,Prepaid,Standard,1,1562.0,0.497
+CUST101456,Lahore,Prepaid,Standard,24,1431.0,0.497
+CUST101036,Karachi,Prepaid,Premium,19,2876.0,0.496
+CUST101733,Multan,Prepaid,Standard,3,1297.0,0.496
+CUST100311,Multan,Prepaid,Basic,25,954.0,0.495
+CUST103648,Karachi,Prepaid,Standard,6,1713.0,0.494
+CUST103635,Karachi,Prepaid,Standard,18,1268.0,0.494
+CUST103996,Karachi,Prepaid,Premium,29,2801.0,0.493
+CUST103803,Lahore,Prepaid,Basic,31,838.0,0.493
+CUST104835,Quetta,Postpaid Monthly,Basic,1,748.0,0.492
+CUST103037,Islamabad,Prepaid,Standard,17,1661.0,0.491
+CUST102679,Islamabad,Prepaid,Premium,16,2925.0,0.491
+CUST104707,Karachi,Prepaid,Premium,45,2901.0,0.489
+CUST100716,Lahore,Postpaid Monthly,Standard,10,1080.0,0.489
+CUST101890,Lahore,Prepaid,Standard,21,1301.0,0.489
+CUST104180,Quetta,Postpaid Monthly,Basic,9,867.0,0.488
+CUST102627,Peshawar,Prepaid,Premium,13,2667.0,0.487
+CUST100525,Karachi,Prepaid,Premium,5,2275.0,0.487
