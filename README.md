@@ -15,6 +15,12 @@ This project analyses 5,000 mobile subscribers to find what drives churn. It the
 | Monthly revenue lost to churn | **PKR 1.78M** |
 | Model ROC-AUC | 0.75 |
 
+## 📊 Power BI dashboard
+
+![Power BI dashboard](powerbi/telecom_dashboard.png)
+
+An interactive Power BI report with KPI cards, churn by contract, tenure, region and risk band, and slicers. It connects directly to the CSV in this repo. The `.pbix` file, DAX measures and build notes are in [`powerbi/`](powerbi/).
+
 ## Insights
 
 1. **Contract type is the biggest lever.** Prepaid churns at **30.1%**, compared with **8.1%** on 12-month postpaid contracts. Moving prepaid users to contracts is the highest-value retention play.
@@ -47,6 +53,7 @@ This project analyses 5,000 mobile subscribers to find what drives churn. It the
 │   ├── churn_by_region.csv          # summary table
 │   └── retention_target_list.csv    # model output: who to call
 ├── images/                          # charts used in this README
+├── powerbi/                         # Power BI dashboard (.pbix), dataset, DAX, screenshot
 └── src/
     ├── generate_data.py             # builds the dataset
     └── analysis.py                  # KPIs, churn drivers, logistic regression model
@@ -62,7 +69,7 @@ python src/analysis.py
 
 ## Tools
 
-Python · pandas · NumPy · Matplotlib · scikit-learn (logistic regression)
+Python · pandas · NumPy · Matplotlib · scikit-learn (logistic regression) · Power BI (DAX)
 
 ---
 👤 **Urwah Altaf**, Data Analyst · [LinkedIn](https://www.linkedin.com/in/urwah-altaf)
